@@ -111,7 +111,7 @@ For documentation, visit [kwt](https://github.com/kenn-io/kwt).
 
 ### kenn-forge
 
-Manage pull requests, issues, reviews, and local workspaces from a maintainer console.
+Manage pull requests, issues, reviews, and workspaces from a local console.
 
 **Install:**
 ```bash
