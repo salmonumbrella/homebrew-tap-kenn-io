@@ -108,3 +108,16 @@ Homebrew also installs tmux, which kwt uses to open workspaces. kwt needs Git
 2.20 or newer.
 
 For documentation, visit [kwt](https://github.com/kenn-io/kwt).
+
+### kenn-forge
+
+Manage pull requests, issues, reviews, and local workspaces from a maintainer console.
+
+**Install:**
+```bash
+brew install kenn-io/tap/kenn-forge
+```
+
+Homebrew also installs Git and tmux for local workspaces.
+
+For documentation, visit [forge.kenn.io](https://forge.kenn.io).
