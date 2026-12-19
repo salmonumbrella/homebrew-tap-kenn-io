@@ -11,6 +11,8 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'jdx/mise-action@v5.2.6'
         - 'step-security/setup-homebrew@v2026.9.21'
+    '.github/workflows/docs.yml':
+        - 'actions/checkout@v7.0.1'
     '.github/workflows/update-casks.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.2'
