@@ -42,21 +42,28 @@ full name:
 brew install kenn-io/tap/docbank
 ```
 
-To use a short name instead, tap this repository and
-[trust](https://docs.brew.sh/Tap-Trust) the formula first:
+Always use the full name. Homebrew has its own `agentsview`, `kata`, `msgvault`,
+and `roborev` packages, and a short name installs those instead. The full name
+also tells Homebrew to [trust](https://docs.brew.sh/Tap-Trust) that one item.
 
-```bash
-brew tap kenn-io/tap
-brew trust --formula kenn-io/tap/docbank
-brew install docbank
-```
-
-Keep the full name for `agentsview`, `kata`, `msgvault`, and `roborev`. Homebrew
-has its own packages with those names, and the short name installs those instead.
-For `agentsview`, that is the desktop app.
+### Switching from `wesm/taps`
 
 The old `wesm/taps` tap is deprecated for these formulae. Use `kenn-io/tap`
 for new installs and updates.
+
+To see which tap each formula came from:
+
+```bash
+brew list --formula --full-name
+```
+
+If one is listed under `wesm/taps`, uninstall it and install it from this tap.
+For example:
+
+```bash
+brew uninstall roborev
+brew install kenn-io/tap/roborev
+```
 
 ## Available Casks
 
@@ -83,7 +90,7 @@ brew install kenn-io/tap/agentsview
 
 ```bash
 agentsview serve
-agentsview usage daily
+agentsview report usage daily
 ```
 
 For full documentation, visit [agentsview.io](https://agentsview.io).
