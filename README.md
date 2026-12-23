@@ -6,12 +6,11 @@
 
 <p align="center">
   <a href="Formula"><img src="https://img.shields.io/badge/Ruby-Homebrew-CC342D?logo=ruby&amp;logoColor=white" alt="Ruby Homebrew formulae"></a>
-  <a href="https://docs.kenn.io"><img src="https://img.shields.io/badge/Docs-docs.kenn.io-blue" alt="Docs"></a>
   <a href="https://discord.gg/fDnmxB8Wkq"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&amp;logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center">
-  <a href="https://docs.kenn.io">Documentation</a> ·
+  <a href="#available-formulas">Documentation</a> ·
   <a href="#installation">Setup Guide</a> ·
   <a href="https://docs.brew.sh/Taps">About Homebrew Taps</a>
 </p>
@@ -40,20 +39,21 @@ You need [Homebrew](https://docs.brew.sh/Installation). Install any tool by its
 full name:
 
 ```bash
-brew install kenn-io/tap/agentsview
+brew install kenn-io/tap/docbank
 ```
 
-To use short names instead, tap and trust this repository first:
+To use a short name instead, tap this repository and
+[trust](https://docs.brew.sh/Tap-Trust) the formula first:
 
 ```bash
 brew tap kenn-io/tap
-brew trust --tap kenn-io/tap
-brew install agentsview
+brew trust --formula kenn-io/tap/docbank
+brew install docbank
 ```
 
-Keep the full name for `kata`, `msgvault`, and `roborev`. Homebrew's own
-repository also has formulae with those names, and the short name installs that
-version.
+Keep the full name for `agentsview`, `kata`, `msgvault`, and `roborev`. Homebrew
+has its own packages with those names, and the short name installs those instead.
+For `agentsview`, that is the desktop app.
 
 The old `wesm/taps` tap is deprecated for these formulae. Use `kenn-io/tap`
 for new installs and updates.
